@@ -1,5 +1,5 @@
 # aml-stress-response-transcriptomics
-[![DOI](https://zenodo.org/badge/1102508711.svg)](https://doi.org/10.5281/zenodo.17690695)
+
 # run_all.R
 # Master script to run the full AML stress-response transcriptomics workflow
 
@@ -185,3 +185,5 @@ To reproduce the full analysis, from discovery datasets through external and tra
 
 ```r
 source("run_all.R")
+
+[![DOI](https://zenodo.org/badge/1102791662.svg)](https://doi.org/10.5281/zenodo.17694870) 
